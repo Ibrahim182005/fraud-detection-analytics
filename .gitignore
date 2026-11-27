@@ -1,0 +1,6 @@
+venv/
+data/
+powerbi/fraud_predictions.csv
+.ipynb_checkpoints/
+__pycache__/
+powerbi/*.pbix
